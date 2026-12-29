@@ -6,15 +6,15 @@
 
 <h1>I am Nzeribe, Mmesoma Stella</h1>
 
-A Fullstack Developer (Frontend-focused) and Computer Science undergraduate passionate about building scalable, user-focused web applications and solving real-world problems through technology 🌍💻
+A Software Engineer with a frontend-focused full-stack background, passionate about building useful digital products and solving real-world problems through technology.🌍💻
 
 In addition to building, I enjoy collaborating on real-world projects, supporting beginner developers, and continuously improving my skills in tech💡✨
 
 - 🧠 **What I build:**
-  Web apps • Responsive websites • Fullstack web solutions • mobile applications (exploring)
+  Web applications • Full-stack solutions • AI-powered applications • API integrations • Intelligent workflows • mobile applications (exploring)
 
 - 🎨 **What I care about:**
-  Clean and responsive UI, accessibility, performance, and writing maintainable, scalable code
+  Clean and responsive interfaces, accessibility, performance, maintainable code, good engineering decisions and building products that solve actual problems.
 
 - 🧩 **Tech Stack I use:**
   React • Next.js • JavaScript • TypeScript • TailwindCSS • HTML • CSS
@@ -23,7 +23,7 @@ In addition to building, I enjoy collaborating on real-world projects, supportin
   I’m an avid reader who loves fiction, and I enjoy expressing myself through music and movement
 
 - 📚 **Learning:**
-  Currently expanding my skillset in backend systems, system design fundamentals, and QA testing
+  Currently expanding my skillset in Python • Applied AI Engineering • LLM Integration • RAG • AI Agents • MCP • AI Systems Integration
 
 - 🤝 **Collaboration:**
   Looking to collaborate on innovative solutions
@@ -32,7 +32,7 @@ In addition to building, I enjoy collaborating on real-world projects, supportin
   She/Her
 
 - 🔍 **Availability:**
-  Open to frontend/fullstack internships, open source opportunities, and growth-focused engineering programs
+  Open to Software Engineering, Applied AI opportunities, meaningful open-source contributions and collaborations.
 
 ## 🛠️ My Toolkit
 
