@@ -4,8 +4,6 @@
   </a>
 </h1>
 
-<h1>I am Nzeribe, Mmesoma Stella</h1>
-
 A Software Engineer with a frontend-focused full-stack background, passionate about building useful digital products and solving real-world problems through technology.🌍💻
 
 In addition to building, I enjoy collaborating on real-world projects, supporting beginner developers, and continuously improving my skills in tech💡✨
@@ -23,10 +21,10 @@ In addition to building, I enjoy collaborating on real-world projects, supportin
   I’m an avid reader who loves fiction, and I enjoy expressing myself through music and movement
 
 - 📚 **Learning:**
-  Currently expanding my skillset in Python • Applied AI Engineering • LLM Integration • RAG • AI Agents • MCP • AI Systems Integration
+  Currently exploring Python • Applied AI Engineering • LLM Integration • RAG • AI Agents • MCP • AI Systems Integration
 
 - 🤝 **Collaboration:**
-  Looking to collaborate on innovative solutions
+  Interested in contributing to meaningful software projects, open-source initiatives and innovative solutions with other developers.
 
 - 👩‍💼 **Pronouns:**
   She/Her
@@ -42,7 +40,6 @@ In addition to building, I enjoy collaborating on real-world projects, supportin
 ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
 ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
-![Svelte](https://img.shields.io/badge/svelte-%23f1413d.svg?style=for-the-badge&logo=svelte&logoColor=white)
 
 ### 🎨 HTML & Styling
 ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
